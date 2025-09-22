@@ -1,0 +1,4 @@
+payment_id,order_id,payment_date,status
+P001,101,2023-06-02,Paid
+P002,102,2023-06-06,Failed
+P003,103,2023-06-08,Paid
